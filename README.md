@@ -2,7 +2,6 @@
 Static sign-up form with custom error styles and validations using `Constraint Validation API`. 
 
 ![Project Image](/images/image.png)
-
 [View Live Demo](https://leejanalipio.github.io/sign-up-form/)
 
 ## Features
